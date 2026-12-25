@@ -10,10 +10,17 @@
 <meta property="og:image" content="https://leveldesignmastery.com/bg/01.jpg">
 <meta property="og:url" content="https://leveldesignmastery.com/">
 <meta name="theme-color" content="#141a22">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,400&family=Source+Sans+3:wght@300;600&display=swap" rel="stylesheet">
+<link rel="canonical" href="https://leveldesignmastery.com/">
 <style>
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/playfair-display-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:900;font-display:swap;src:url(fonts/playfair-display-latin-900-normal.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/playfair-display-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:300;font-display:swap;src:url(fonts/source-sans-3-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/source-sans-3-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/source-sans-3-latin-700-normal.woff2) format('woff2')}
+  .legal{position:fixed;z-index:2;left:0;right:0;bottom:20px;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;font:400 .9rem 'Source Sans 3',sans-serif}.legal a{color:#dfe5ec;text-decoration:none;text-shadow:0 1px 6px #000}.legal a:hover,.legal a:focus-visible{text-decoration:underline}
+
   *{margin:0;padding:0;box-sizing:border-box}
   html,body{height:100%;background:#141a22;color:#fff;overflow:hidden}
   .bg{position:fixed;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.04);
@@ -38,6 +45,7 @@
   <div class="line"></div>
   <p class="author">Manuel Mendiluce</p>
 </main>
+<nav class="legal" aria-label="Legal"><a href="legal.html#legal">Legal notice</a><a href="legal.html#privacy">Privacy</a><a href="legal.html#cookies">Cookies</a></nav>
 <script>
 (function(){
   var imgs=['01','02','03','04','05','06','07','08'].map(function(n){return 'bg/'+n+'.jpg'});
@@ -57,5 +65,6 @@
   },INTERVAL);
 })();
 </script>
+<script src="consent.js"></script>
 </body>
 </html>
